@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "react-native-pierre",
-    "slug": "react-native-pierre",
+    "name": "react-native-pierre-demo",
+    "slug": "react-native-pierre-demo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +13,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clemg.react-native-pierre-demo"
     },
     "android": {
       "adaptiveIcon": {
